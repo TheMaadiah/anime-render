@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,400&display=swap&#39;');
+@import url('https://fonts.googleapis.com/css2?family=Lovers+Quarrel&display=swap&#39;');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    background: black;
+    overflow: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container .btn {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #00a8ff;
+    color: #fff;
+    cursor: pointer;
+}
+
+.container .btn:hover {
+    background: #0097e6;
+}
+
+nav {
+    background: black;
+    padding: 0 20px;
+    width: 100%;
+    height: 80px;
+}
+
+.logo h1 {
+    color: #0097e6;
+}
+
+nav .nav-items {
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    align-items: center;
+}
+
+.nav-items ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-items ul li {
+    list-style: none;
+    margin-left: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.nav-items ul li a {
+    color: #fff
+}
+
+.nav-items ul li a:hover {
+    color: darkred;
+}
+
+.nav-items ul li a.active {
+    color: #00a8ff;
+}
+.wiki{
+    color: darkred;
+}
+.banner-container {
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.banner {
+    font-family: 'Lovers Quarrel', cursive;
+    font-size: 100px;
+    color: darkred;
+    background: rgb(16, 16, 16);
+    padding: 0 20px;
+    width: 100%;
+    height: 50vh;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.banner:hover{
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+.banner-container .btn {
+    font-family: 'Poppins', sans-serif;
+    background: #00a8ff;
+    color: rgb(16, 16, 16);
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.banner-container .btn:hover {
+    background: #0097e6;
+    color: darkred;
+}
+
+.container .title {
+    color: #00a8ff;
+    font-size: 30px;
+    font-weight: 600;
+    margin: 40px 0;
+}
+
+.anime-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-gap: 30px;
+    margin: 20px 0;
+}
+
+.anime-container .anime-card {
+    background: black;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgb(244, 244, 244);
+    transition: all 0.3s ease-in-out;
+}
+
+.anime-container .anime-card:hover {
+    box-shadow: 2px 2px 20px #00a8ff, -2px -2px 20px red;
+}
+
+.anime-card .anime-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+}
+div{
+    color: #fff;
+}
+.anime-card .anime-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.anime-info .anime-name {
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.anime-info .btn {
+    background: gray;
+    color: black;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.anime-info .btn:hover {
+    background: #0097e6;
+}
+
+/* error component styling */
+
+.error-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+    height: 60vh;
+}
+
+.error-page .error-code {
+    font-size: 150px;
+    font-weight: 600;
+    color: #00a8ff;
+}
+
+.error-page .error-text {
+    font-size: 34px;
+    font-weight: 600;
+    color: #000;
+}
+
+/* Single Product */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.flex-container .anime-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    border: 5px solid #00a8ff;
+    border-radius: 5px;
+}
+
+.anime-infos .row {
+    margin: 10px 0;
+}
+
+.anime-infos .row .label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #000;
+}
+.info{
+    font-size: 20px;
+    font-weight: 100;
+}

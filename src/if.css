@@ -1,0 +1,13 @@
+
+.active{
+    width: 200px;
+    height: 100px;
+    background-color: gray;
+    border: 1px solid black;
+}
+.adjusted{
+    width: 200px;
+    height: 100px;
+    background-color: blue;
+    border: 1px dotted green;
+}
